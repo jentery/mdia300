@@ -14,7 +14,7 @@
 
 * M Jan 25: Make it an image. Workshop on audio with a guest instructor.  
 * R Jan 28: Make it audio. Workshop on plain text. 
-* M Feb 1: Make it ASCII. Workshop on video with a guest instructor. *Submit Log 1.* 
+* M Feb 1: Make it ASCII. Workshop on video with a guest instructor. *Submit Portfolio V1.* 
 * R Feb 4: Make it a video. Guest speaker. 
 * M Feb 8: Feedback and skillshare. 
 * R Feb 11: Make it an interface. Workshop on games. 
@@ -24,7 +24,7 @@
 
 ## Module 3: Frameworks 
 
-* M Mar 1: Make it indeterminate. Guest speaker. *Submit Log 2.* 
+* M Mar 1: Make it indeterminate. Guest speaker. *Submit Portfolio V2.* 
 * R Mar 4: Make it abstract. 
 * M Mar 8: Make it representational. 
 * R Mar 11: Make it an instrument. 
@@ -33,8 +33,9 @@
 * M Mar 22: Make it a product. 
 * R Mar 25: Make it a fanwork. Feedback and skillshare. 
 * M Mar 29: No class 
-* R Apr 1: Make it a portfolio. *Submit Log 3*. 
+* R Apr 1: Make it a portfolio. *Submit Portfolio V3*. 
 * M Apr 5: Presentations. Last class. 
-* M Apr 19: *Submit portfolio*. 
+* M Apr 19: *Submit Portfolio V4*. 
+
 
 *This draft is drafty. Changes are inevitable.*
