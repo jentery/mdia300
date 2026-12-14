@@ -4,7 +4,7 @@
 
 ## Module 1: Movements
 
-* R Jan 8: Introductions. Discuss the politics and aesthetics of media praxis. 
+* R Jan 8: Introductions. Start a journal. Discuss the politics and aesthetics of media praxis. 
 * M Jan 11: Survey some -isms. Visit Special Collections? 
 * R Jan 14: Media and Manifestos. Workshop on metadata. Review the [Gameplay Metadata Schema](https://uvicpraxis.github.io/metadata.html).
 * M Jan 18: Pick an -ism. Workshop on images. Visit the DSC?  
