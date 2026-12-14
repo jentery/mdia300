@@ -7,13 +7,13 @@
 * R Jan 8: Introductions. Discuss the politics and aesthetics of media praxis. 
 * M Jan 11: Survey some -isms. Visit Special Collections? 
 * R Jan 14: Media and Manifestos. Workshop on metadata. Review the [Gameplay Metadata Schema](https://uvicpraxis.github.io/metadata.html).
-* M Jan 18: Pick an -ism. Workshop on images with a guest instructor.  
-* R Jan 21: Situate yourself and your research. Guest speaker. 
+* M Jan 18: Pick an -ism. Workshop on images. Visit the DSC?  
+* R Jan 21: Situate yourself and your research.
 
 ## Module 2: Media 
 
 * M Jan 25: Make it an image. Workshop on audio with a guest instructor.  
-* R Jan 28: Make it audio. Workshop on plain text. 
+* R Jan 28: Make it audio. Workshop on plain text. Guest speaker. 
 * M Feb 1: Make it ASCII. Workshop on video with a guest instructor. *Submit Portfolio V1.* 
 * R Feb 4: Make it a video. Guest speaker. 
 * M Feb 8: Feedback and skillshare. 
